@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "id": "fl_noir_black",
+      "name": "Noir Black",
+      "category": "Black Cinema",
+      "access": "FREE",
+      "shaderMode": 4,
+      "defaultIntensity": 0.7,
+      "defaultDurationMs": 0
+    },
+    {
+      "id": "fl_crimson_hdr",
+      "name": "Crimson HDR",
+      "category": "Red Grade",
+      "access": "PRO",
+      "shaderMode": 5,
+      "defaultIntensity": 0.85,
+      "defaultDurationMs": 0
+    }
+  ]
+}
