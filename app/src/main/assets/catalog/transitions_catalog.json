@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "id": "tr_red_wipe",
+      "name": "Red Wipe",
+      "category": "Red Swipe",
+      "access": "FREE",
+      "shaderMode": 2,
+      "defaultIntensity": 0.7,
+      "defaultDurationMs": 800
+    },
+    {
+      "id": "tr_gold_zoom",
+      "name": "Gold Zoom",
+      "category": "Yellow Flash",
+      "access": "PRO",
+      "shaderMode": 3,
+      "defaultIntensity": 0.8,
+      "defaultDurationMs": 950
+    }
+  ]
+}
