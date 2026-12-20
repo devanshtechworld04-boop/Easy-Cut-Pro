@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "id": "fx_yellow_flash",
+      "name": "Yellow Flash",
+      "category": "Yellow Glow",
+      "access": "FREE",
+      "shaderMode": 0,
+      "defaultIntensity": 0.75,
+      "defaultDurationMs": 1200
+    },
+    {
+      "id": "fx_red_glitch",
+      "name": "Red Glitch",
+      "category": "Red Neon",
+      "access": "PRO",
+      "shaderMode": 1,
+      "defaultIntensity": 0.85,
+      "defaultDurationMs": 1500
+    }
+  ]
+}
