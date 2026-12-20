@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "id": "tp_reels_punch",
+      "name": "Reels Punch",
+      "category": "Shorts Hook",
+      "access": "FREE",
+      "shaderMode": 0,
+      "defaultIntensity": 0.75,
+      "defaultDurationMs": 5000
+    },
+    {
+      "id": "tp_pro_trailer",
+      "name": "Pro Trailer",
+      "category": "Cinema Cut",
+      "access": "PRO",
+      "shaderMode": 2,
+      "defaultIntensity": 0.9,
+      "defaultDurationMs": 10000
+    }
+  ]
+}
